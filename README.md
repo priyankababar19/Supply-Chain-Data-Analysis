@@ -42,6 +42,12 @@ The project includes two dashboard views:
 
 Refer to the Dashboard-Screenshots folder for the dashboard previews.
 
+Dashboard Preview
+
+1. Supply Chain Analysis Dashboard Screenshot
+
+2. Supply Chain Product Comparision Dashboard Screenshot
+
 ## Project Deliverables
 
 - Detailed Supply Chain Analysis Report.
